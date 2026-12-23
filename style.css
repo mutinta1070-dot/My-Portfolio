@@ -1,2 +1,340 @@
+*{
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+}
 
+:root {
+     --bg-periwinkle: #b4b2f5;
+     --bg-peach: #f3d8ce;
+     --text-dark: #1a1a1a;
+     --text-white: #ffffff;
+     --card-bg: #ffffff;
+     --font-display: "Poppins", sans-serif;
+     --font-body: "inter", sans-serif;
+     --font-script: "Great Vibes", cursive;
+}
 
+html {
+    scroll-behavior: smooth; 
+}
+
+img {
+     max-width: 100%;
+     display: block;
+}
+
+a {
+     text-decoration: none;
+     color: inherit;
+}
+
+ul {
+     list-style: none;
+}
+
+.container {
+     max-width: 1500px;
+     margin: 0 auto;
+     padding: 0 24px;
+     width: 100%;
+}
+
+.section-title {
+     font-family: var(--font-display);
+     font-size: 2.25rem;
+     font-weight: 800;
+     margin-bottom: 24px;
+}
+
+.hero-section {
+     background-color: var(--bg-periwinkle);
+     min-height: 85vh;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     padding: 28px 0 40px;
+     align-self: stretch;
+}
+
+.navbar {
+     width: 100%;
+     align-items: center;
+     display: flex;
+     justify-content: space-between;
+     padding: 0;
+}
+
+.brand-tag {
+     font-weight: 600;
+     font-size: 0.95rem;
+     background-color:  rgba(255, 255, 255, 0.35);
+     padding: 6px 14px;
+     border-radius: 999px;
+}
+
+.nav-links {
+     display: flex;
+     gap: 24px;
+     font-weight: 500;
+     align-items: center;
+     background-color: rgba(255, 255, 255, 0.45); /* Single rounded pill container */
+     padding: 10px 26px;
+     border-radius: 999px;
+     font-size: 0.95rem;
+}
+
+.nav-links a {
+  padding: 4px 8px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links a:hover {
+     text-decoration: underline;
+     background-color: var(--card-bg);
+}
+
+.hero-center {
+     position: relative;
+     text-align: center;
+     margin:auto 0;
+}
+
+.hero-section .container {
+     flex: 1;
+     display: flex;
+     flex-direction: column;
+     width: 100%;
+     justify-content: space-between;
+}
+
+.hero-display {
+     font-family: var(--font-display);
+     font-size: clamp(3.5rem, 11vw, 7.5rem);
+     font-weight: 800;
+     color: var(--text-white);
+     line-height: 1;
+     letter-spacing: -2px;
+}
+
+.hero-script {
+     font-family: sans-serif;
+     font-size:  clamp(2.2rem, 5vw, 3.8rem);
+     color: var(--text-dark);
+     margin-top: -22px;
+}
+
+.social-bar {
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 24px;
+     font-weight: 500;
+     font-size: 0.95rem;
+}
+
+.social-bar a {
+     background-color: rgba(255, 255, 255, 0.35);
+     padding: 8px 18px;
+     border-radius: 999px;
+     transition: background-color 0.2s ease;
+}
+
+.social-bar a:hover {
+     background-color:rgba(255, 255, 255, 0.65)
+}
+
+.about-section {
+     background-color: var(--bg-peach);
+     padding: 80px 0;
+}
+
+.about-layout {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 48px;
+}
+
+.about-text {
+     flex: 1 1 420px;
+}
+
+.about-text p {
+     margin-bottom: 16px;
+     font-size: 1.05rem;
+}
+
+.about-media {
+     flex: 0 1 300px;
+     margin: 0 auto;
+}
+
+.profile-photo {
+     width: 280px;
+     height: 280px;
+     object-fit: cover;
+     border-radius: 24px;
+     border: 6px solid var(--text-white);
+     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.skills-section {
+     background-color: var(--bg-periwinkle);
+     padding: 72px 0;
+     text-align: center;
+}
+
+.skills-grid {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 16px;
+     max-width: 750px;
+     margin: 0 auto;
+}
+
+.skill-pill {
+     background-color: var(--card-bg);
+     font-weight: 600;
+     padding: 12px 24px;
+     border-radius: 999px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.project-section {
+     background-color: var(--bg-peach);
+     padding: 80px 0;
+}
+
+.projects-grid {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 28px;
+}
+
+.project-card {
+    background-color: var(--card-bg);
+  border-radius: 20px;
+  overflow: hidden;
+  flex: 1 1 300px; 
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06); 
+}
+
+.project-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background-color: #e5e7eb;
+}
+
+.project-info {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-info h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.project-info p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 16px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.project-tags span {
+  font-size: 0.8rem;
+  font-weight: 600;
+  background-color: var(--bg-peach);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.project-links {
+  margin-top: auto; 
+  display: flex;
+  gap: 12px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  flex: 1;
+}
+
+.btn-primary {
+  background-color: var(--text-dark);
+  color: var(--text-white);
+}
+
+.btn-secondary {
+  background-color: var(--bg-periwinkle);
+  color: var(--text-dark);
+}
+
+.contact-section {
+  background-color: var(--bg-periwinkle);
+  padding: 80px 0;
+}
+
+.contact-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  color: var(--text-white);
+  line-height: 1.1;
+}
+
+.cta-subtitle {
+     margin-top: 16px;
+     max-width: 440px;
+     font-size: 1.05rem;
+     color: var(--text-dark);
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-list a {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.45);
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.contact-list a:hover {
+  background-color: var(--card-bg);
+}
